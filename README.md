@@ -1,4 +1,4 @@
-# API-Testing-Postman-Portfolio # API Testing Project using Postman
+API Testing Project using postman
 
 I built this project to practice and showcase my backend testing skills. The main goal was to ensure that the REST APIs perform correctly under different conditions by validating responses, status codes, and error handling.
 
